@@ -1,4 +1,4 @@
-`TankDriver` is a wrapper around the DcMotor class to control two motors at once, and add the functionality to steer like a tank.
+`TankDriver` is a wrapper around the `DcMotor` class to control two motors at once, and add the functionality to steer like a tank.
 
 ## Methods
 ### Public
