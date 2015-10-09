@@ -1,4 +1,4 @@
-`TankDriver` is a simple wrapper around the `DcMotor` class to control two motors at once, and add the functionality to steer like a tank.
+[`TankDriver`](https://github.com/earthquakers/RobotControl/blob/master/src/main/java/com/qualcomm/ftcrobotcontroller/opmodes/TankDriver.java) is a simple wrapper around the `DcMotor` class to control two motors at once, and add the functionality to steer like a tank.
 
 ## Methods
 The constructor, takes two `DcMotor` instances
