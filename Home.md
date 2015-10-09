@@ -1,1 +1,1 @@
-Welcome to the RobotControl wiki!
+Welcome to the RobotControl wiki! In this wiki we'll describe our findings and our difficulties.
