@@ -1,4 +1,4 @@
-`TankDriver` is a wrapper around the `DcMotor` class to control two motors at once, and add the functionality to steer like a tank.
+`TankDriver` is a simple wrapper around the `DcMotor` class to control two motors at once, and add the functionality to steer like a tank.
 
 ## Methods
 The constructor, takes two `DcMotor` instances
@@ -16,14 +16,14 @@ boolean isBusy(char motor);
 
 
 Drive at the given speed to the given direction,
-both range from -100 to 100
+both range from `-100` to `100`
 ```java
 void drive(int power, int direction);
 ```
 
 
 Drive forward at the given speed,
-range from -100 to 100
+range from `-100` to `100`
 ```java
 void drive(int power);
 ```
